@@ -1,0 +1,365 @@
+.navbar{
+     position:fixed;
+    top:0;
+   width:98%;
+    background:black;
+    padding:7px;
+    display:flex;
+    gap:0px;
+     z-index:9999;
+     justify-content: space-between;
+}
+body{
+    margin:0;
+}
+.nav{
+    margin-top:10px;
+    margin-right:10px;
+   
+    margin-bottom:10px;
+   
+   
+}
+
+.search{
+    padding: 10px;
+}
+.search:hover {
+    background-color:rgb(255, 0, 30);
+     paddding:10px;
+    /* padding:30px; */
+    /* padding: 10px; */
+}
+.navbar a{
+    color:white;
+    text-decoration:none;
+    /* margin-right:30px; */
+}
+
+
+.search{
+    /* margin-left:auto; */
+    color:white;
+     /* padding:27px; */
+}
+/* .nav:hover a{
+    background-color: grey;
+    padding: 10px;
+} */
+/* /* select{ */
+select{
+    background-color:black;
+    color:white;
+}
+select:hover{
+    background-color:grey;
+    /* padding:27px; */
+}
+    
+.Home{
+    margin:auto;
+}
+a:visited{
+    color:white;
+}
+a{
+   margin-left: 20px; 
+   padding: 20px;
+     margin-bottom:5px;
+     margin-right:0px;
+     margin-left:0px;
+   
+}
+a:hover{
+    background-color:grey;
+    padding: 20px;
+     margin-right:0px;
+     margin-left:0px;
+    /* /* margin-left: 20px;  */
+   /* margin-bottom:5px;  */
+    
+}
+
+a:active{
+    background-color:grey;
+}
+.head1{
+    position:relative;
+}
+.sec{
+    position:absolute;
+    top:900px;
+    left:600px;
+    bottom:20px;
+    color:white;
+}
+.we{
+    color:grey;
+}
+.lorem{
+    text-align:center;
+}
+.box1,.box2,.box3{
+    display:flex;
+   
+}
+.container{
+    
+   
+    margin-left:300px;
+    
+    /* justify-content:space-around; */
+}
+.bo1{
+    display:inline-block;
+    text-align:center;
+    margin:20px;
+}
+
+.bo1 p{
+    margin-bottom:10px;
+}
+
+.bo1 img{
+    width:250px;
+    height:300px;
+}
+
+
+.tou{
+    margin-top:200px;
+    width:100%;
+    background:black;
+    color:white;
+    padding-bottom:40px;
+}
+.tr{
+    padding-top:100px;
+}
+.tic{
+    color:grey;
+}
+.months{
+    background-color:white;
+    width:70%;
+    margin:auto;
+}
+.month{
+    padding:15px;
+    border-bottom:1px solid lightgray;
+    color:gray;
+}
+.sold{
+    background-color:red;
+    color:white;
+    padding:5px 10px;
+    margin-left:20px;
+}
+.count{
+    background-color:black;
+    color:white;
+    border-radius:50%;
+    padding:5px 10px;
+    float:right;
+}
+.img{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    padding-top:10px;
+}
+.card1{
+    background-color:white;
+    color:black;
+    width:300px;
+    padding:20px;
+    justify-content:space-around;
+}
+.card2{
+    background-color:white;
+    color:black;
+    width:300px;
+    padding:20px;
+    justify-content:space-around;
+}
+.card3{
+    background-color:white;
+    color:black;
+    width:300px;
+    padding:20px;
+    justify-content:space-around;
+}
+
+
+.btn{
+
+    background-color:black;
+
+    color:white;
+
+    padding:10px;
+
+}
+
+.testbtn{
+
+       background-color:black;
+
+    color:white;
+
+    padding:10px;
+
+}
+
+.btn:hover{
+
+    background-color:grey;
+
+    color:black;
+
+}
+
+.testbtn:hover{
+
+     background-color:grey;
+
+    color:black;
+
+}
+
+.hee{
+    color:grey;
+}
+.con{
+    padding-top:60px;
+}
+.ha{
+    color:grey;
+}
+/* .card1:hover{
+    background-color:grey;
+}
+.card2:hover{
+    background-color:grey;
+}
+.card3:hover{
+    background-color:grey;
+} */
+.ico1{
+    color:black; 
+}
+.ico2{
+    color:black;
+     padding-top:10px;
+}
+.ico3{
+    color:black;
+    padding-top:10px; 
+}
+.ico{
+    padding-left:400px;
+   padding-top:10px;
+}
+.context{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start; 
+}
+.for{
+    margin-left:700px;
+    margin-top:-80px;
+    display:flex;
+    gap:10px;
+}
+input{
+     padding:20px;
+}
+.fom{
+    width:50%;
+}
+.fom{
+    margin-top:5px;
+    margin-left:700px;
+}
+.wid{
+    width:50%;
+    margin-bottom:30px;
+    padding:20px;
+}
+.btn8{
+    background-color:black;
+    color:white;
+    margin-left:1020px;
+    margin-right:20px;
+    padding:10px;
+    width:100px;
+    margin-bottom:10px;
+}
+.btn8:hover{
+    background-color:grey;
+}
+.ima{
+    margin-top:40px;
+}
+.ivo2:hover{
+    background-color:wheat;
+}
+.ivo1:hover{
+    background-color:wheat;
+}
+.ivo3:hover{
+     background-color:wheat;
+}
+.ivo4:hover{
+    background-color:wheat;
+}
+.ivo5:hover{
+    background-color:wheat;
+}
+.ivo6 :hover{
+    background-color:wheat;
+    
+}
+.ivo1,.ivo2,.ivo3,.ivo4,.ivo5,.ivo6{
+   color:grey;
+   font-size:20px;
+}
+.wwe{
+    display:flex;
+    gap:5px;
+    text-align:center;
+    margin-left:700px;
+    padding-top:40px;
+    margin-right:5px;
+}
+/* .ac{
+    text-align:center;
+   color:grey;
+    margin-left:20px;
+    padding-top:10px; */
+/* } */
+#ah{
+    color:grey;
+    margin:0px;
+    padding:0px;
+   
+}
+#si{
+    color:grey;
+    margin:0px;
+    padding:0px;
+}
+#ah:hover{
+    background-color:green;
+}
+#ac{
+    text-align:center;
+    margin-top:20px;
+    margin-left:80px;
+}
+.im1:hover{
+    /* background-color:grey; */
+    opacity:0.6;
+}
+
+
